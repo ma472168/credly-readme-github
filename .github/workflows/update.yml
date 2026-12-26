@@ -1,0 +1,28 @@
+name: Actualizar insignias de Credly
+
+on:
+  schedule:
+    - cron: "0 12 * * 1"  # lunes
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  badges:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: ma472168/credly-readme-github
+          path: tool
+      - run: python3 tool/generate.py
+      - run: |
+          git add README.md credly
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Actualiza insignias de Credly"
+          git pull --rebase --autostash
+          git push
