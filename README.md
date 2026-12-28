@@ -8,7 +8,12 @@ Muestra tus insignias de Credly en tu README de GitHub, cada una con su nombre, 
 
    ```html
    <!-- CREDLY:START -->
-   <!-- CREDLY:END -->
+<p align="center">
+  <a href="https://www.credly.com/badges/2de933f8-a93c-4770-82f1-29ca8aba97ca"><img src="./credly/2de933f8-a93c-4770-82f1-29ca8aba97ca.svg" width="190" alt="Introduction to Cybersecurity" title="Introduction to Cybersecurity"></a>
+  <a href="https://www.credly.com/badges/e17e4422-65f9-4bf7-b816-f8651e2ed968"><img src="./credly/e17e4422-65f9-4bf7-b816-f8651e2ed968.svg" width="190" alt="Linux Unhatched" title="Linux Unhatched"></a>
+  <a href="https://www.credly.com/badges/26271b2a-1827-4ea9-834f-0da3513f2496"><img src="./credly/26271b2a-1827-4ea9-834f-0da3513f2496.svg" width="190" alt="CCNA: Introduction to Networks" title="CCNA: Introduction to Networks"></a>
+</p>
+<!-- CREDLY:END -->
    ```
 
 2. En tu repo de perfil, crea `.github/workflows/credly.yml` con este contenido:
